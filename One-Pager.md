@@ -1,6 +1,4 @@
-[_Template de One Pager DE PHIL ET ZACK.pdf](https://github.com/StudioXPEtudiant/23-24.QC.D.S2_TNOW/files/13329019/_Template.de.One.Pager.DE.PHIL.ET.ZACK.pdf)
-
-
+[_Template de One Pager DE PHIL ET ZACK Et Mathis (2).pdf](https://github.com/StudioXPEtudiant/23-24.QC.D.S2_TNOW/files/13467863/_Template.de.One.Pager.DE.PHIL.ET.ZACK.Et.Mathis.2.pdf)
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-bf5c91d5-7fff-a943-d3f0-ce3b573b3e68"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:20pt;font-family:'Amatic SC',cursive;color:#ff9900;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">One Pager&nbsp;</span></p><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#ff9900;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Cadrage :&nbsp;</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
